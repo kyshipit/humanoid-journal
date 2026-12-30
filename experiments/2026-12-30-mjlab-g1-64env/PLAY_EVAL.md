@@ -1,0 +1,6 @@
+- checkpoint、加载命令、Viser 设置、截图编号。
+- Controls：`Twist Enable`、`lin_vel_x=0.5`、`Track camera off`、Steps。
+- Visualization：Contact points/Contact forces 是否双脚持续接触、有无摆动相。
+- Rewards：各面板数值。
+- Metrics：只有 `mean_action_acc`；`error_vel_xy` 过滤无结果的原因。
+- 结论：只基于截图，写“该 checkpoint 在本次评估中双脚持续接触、无可见位移；未观察到交替步态”。最终 checkpoint 另起一节。

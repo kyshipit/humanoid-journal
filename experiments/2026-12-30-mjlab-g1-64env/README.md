@@ -1,0 +1,5 @@
+- 实验目标、日期、任务 `Unitree-G1-Flat`、命令 `python scripts/train.py Unitree-G1-Flat --env.scene.num-envs=64`。
+- 环境步长 0.02、物理步长 0.005。
+- 结果摘要：只写有证据的，如 iter833/4613 指标、中途 model_4200 的 Viser 观察。
+- 证据链接：`PROGRESS.md`、`metrics.csv`、`screenshots/`。
+- 结论边界：已验证什么、未验证什么。

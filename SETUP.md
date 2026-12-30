@@ -1,0 +1,5 @@
+- 系统/驱动/conda 环境/关键版本。
+- 修复记录：`warp-lang 1.19.0` 默认 CUDA13 构建报 `Invalid device identifier: cuda:0`，换 `+cu12` wheel 的命令和验证方法。
+- 已知警告：`CUDA Graphs disabled: driver 12.3 < 12.4`；MULTICCD 圆柱配对最多 1 接触；WSL2 下 `GL_RENDERER=D3D12 RTX3060`。
+- 复现命令：`conda activate unitree_rl_mjlab`、训练命令、play 命令。
+- 证据索引：对应截图/文本编号。

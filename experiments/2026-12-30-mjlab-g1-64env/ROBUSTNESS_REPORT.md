@@ -1,0 +1,4 @@
+- 已观察的警告和限制：CUDA Graphs disabled、MULTICCD、Warp CUDA12 构建、Viser 7~9 FPS 渲染慢。
+- 训练/play 资源竞争观察：Steps/s 648→341，原因待验证（episode 变长 vs 同时开 play/Viser）。
+- Viser 评估限制：MetricsManager 只有 `mean_action_acc`，训练里的 `error_vel_xy` 不在 Viser 显示。
+- 后续 Sim2Sim/ONNX 部署待查项清单，不要写未做的结论。

@@ -1,0 +1,43 @@
+################################################################################
+                         Learning iteration 4920/10001                   
+
+                            Total steps: 7558656
+                       Steps per second: 348
+                        Collection time: 4.197s
+                          Learning time: 0.215s
+                        Mean value loss: 0.0686
+                    Mean surrogate loss: -0.0342
+                      Mean entropy loss: 27.8250
+                            Mean reward: -9.12
+                    Mean episode length: 431.47
+                        Mean action std: 0.65
+            Metrics/twist/error_vel_yaw: 1.0956
+            Episode_Reward/soft_landing: -0.0152
+             Metrics/twist/error_vel_xy: 0.3841
+             Metrics/slip_velocity_mean: 0.2263
+          Episode_Reward/action_rate_l2: -0.4049
+        Episode_Reward/joint_pos_limits: -0.0022
+             Metrics/landing_force_mean: 198.7665
+                    Episode_Reward/pose: 0.1196
+          Episode_Reward/foot_clearance: -0.0115
+               Episode_Reward/foot_gait: 0.0678
+     Episode_Reward/body_orientation_l2: -0.0145
+            Episode_Reward/body_ang_vel: -0.0287
+           Episode_Reward/is_terminated: -0.2000
+               Episode_Reward/foot_slip: -0.0091
+            Episode_Reward/joint_acc_l2: -0.0535
+         Episode_Reward/self_collisions: -0.0025
+        Episode_Metrics/mean_action_acc: 1.2397
+             Episode_Reward/stand_still: -0.0211
+           Episode_Termination/time_out: 0.0000
+  Episode_Reward/track_angular_velocity: 0.0680
+          Metrics/angular_momentum_mean: 1.4980
+          Episode_Termination/fell_over: 1.3333
+        Episode_Reward/angular_momentum: -0.0303
+   Episode_Reward/track_linear_velocity: 0.1388
+--------------------------------------------------------------------------------
+                         Iteration time: 4.41s
+                           Time elapsed: 5:49:06
+                                    ETA: 6:00:22
+
+################################################################################

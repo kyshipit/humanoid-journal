@@ -1,0 +1,4 @@
+- 复制 play 日志的 16 项权重表。
+- 记录中途 Rewards 面板观察值及截图编号。
+- 记录异常项：`track_linear_velocity` 有部分分但 Viser 双脚贴地；`stand_still=0`、`is_terminated=0`。
+- 没有改奖励就写“未改动”；以后改奖励按“日期/改动/证据/结果”追加。
