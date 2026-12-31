@@ -1,0 +1,14 @@
+Warp 1.19.0 initialized:
+   CUDA Toolkit 12.9, Driver 12.3
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 3060 Laptop GPU" (6 GiB, sm_86, mempool enabled)
+
+~/miniforge3/envs/unitree_rl_mjlab/lib/python3.11/site-packages/mujoco_warp/_src/io.py:301: UserWarning:
+        CUDA version < 12.4 detected
+        - graph capture may be unreliable for < 12.3
+        - conditional graph nodes are not available for < 12.4
+          Model.opt.graph_conditional should be set to False
+
+~/miniforge3/envs/unitree_rl_mjlab/lib/python3.11/site-packages/mujoco_warp/_src/io.py:713: UserWarning: MULTICCD is enabled, but the scene contains CCD pairs without multicontact support: [('CYLINDER', 'CYLINDER'), ('CYLINDER', 'BOX'), ('CYLINDER', 'MESH')]. At most 1 contact will be generated for these pairs.
+[WARNING] CUDA Graphs disabled: driver 12.3 < 12.4

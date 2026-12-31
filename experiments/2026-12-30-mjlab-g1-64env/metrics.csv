@@ -1,0 +1,4 @@
+iteration,source,total_steps,steps_per_second,collection_time_s,learning_time_s,mean_value_loss,mean_surrogate_loss,mean_entropy_loss,mean_reward,mean_episode_length,mean_action_std,error_vel_xy,error_vel_yaw,slip_velocity_mean,landing_force_mean,fell_over,time_out,track_linear_velocity,track_angular_velocity,pose,foot_gait,stand_still,is_terminated,evidence
+833,train_terminal,1281024,648,,,0.0058,-0.0238,30.2953,-4.70,26.60,0.69,0.0394,0.1351,0.3048,210.0409,2.6818,0.0000,0.0075,0.0022,0.0053,0.0073,-0.0031,-0.2000,terminal_iter_833
+4613,train_terminal,7087104,341,4.278,0.222,0.0341,-0.0414,27.7518,-9.16,424.82,0.64,0.4989,1.1375,0.2330,191.3948,1.0000,0.0000,0.1094,0.0732,0.1542,0.0917,0.0000,-0.2000,terminal_iter_4613
+4920,screenshots/02_train_iter_4920.txt,7558656,348,4.197,0.215,0.0686,-0.0342,27.8250,-9.12,431.47,0.65,0.3841,1.0956,0.2263,198.7665,1.3333,0.0000,0.1388,0.0680,0.1196,0.0678,-0.0211,-0.2000,screenshots/02_train_iter_4920.txt

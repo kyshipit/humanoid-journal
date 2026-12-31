@@ -1,5 +1,5 @@
 Permissions Size User  Date Modified Name
-.rw-r--r--   11M facta 30 Dec 18:17  events.out.tfevents.1798604922.verba.2026.0
+.rw-r--r--   14M facta 30 Dec 19:46  events.out.tfevents.1798604922.verba.2026.0
 drwxr-xr-x     - facta 30 Dec 12:28  git
 .rw-r--r--  5.3M facta 30 Dec 12:28  model_0.pt
 .rw-r--r--  5.3M facta 30 Dec 12:36  model_100.pt
@@ -50,5 +50,18 @@ drwxr-xr-x     - facta 30 Dec 12:28  git
 .rw-r--r--  5.3M facta 30 Dec 17:57  model_4600.pt
 .rw-r--r--  5.3M facta 30 Dec 18:04  model_4700.pt
 .rw-r--r--  5.3M facta 30 Dec 18:11  model_4800.pt
+.rw-r--r--  5.3M facta 30 Dec 18:18  model_4900.pt
+.rw-r--r--  5.3M facta 30 Dec 18:25  model_5000.pt
+.rw-r--r--  5.3M facta 30 Dec 18:32  model_5100.pt
+.rw-r--r--  5.3M facta 30 Dec 18:39  model_5200.pt
+.rw-r--r--  5.3M facta 30 Dec 18:46  model_5300.pt
+.rw-r--r--  5.3M facta 30 Dec 18:53  model_5400.pt
+.rw-r--r--  5.3M facta 30 Dec 19:00  model_5500.pt
+.rw-r--r--  5.3M facta 30 Dec 19:07  model_5600.pt
+.rw-r--r--  5.3M facta 30 Dec 19:14  model_5700.pt
+.rw-r--r--  5.3M facta 30 Dec 19:20  model_5800.pt
+.rw-r--r--  5.3M facta 30 Dec 19:27  model_5900.pt
+.rw-r--r--  5.3M facta 30 Dec 19:34  model_6000.pt
+.rw-r--r--  5.3M facta 30 Dec 19:41  model_6100.pt
 drwxr-xr-x     - facta 30 Dec 12:28  params
-.rw-r--r--  879k facta 30 Dec 18:11  policy.onnx
+.rw-r--r--  879k facta 30 Dec 19:41  policy.onnx

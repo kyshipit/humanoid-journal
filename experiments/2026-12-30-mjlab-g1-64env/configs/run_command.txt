@@ -1,0 +1,15 @@
+## `configs/run_command.txt`
+
+```text
+conda activate unitree_rl_mjlab
+cd ~/unitree_rl_mjlab
+python scripts/train.py Unitree-G1-Flat --env.scene.num-envs=64
+
+play:
+python scripts/play.py Unitree-G1-Flat \
+  --checkpoint-file=logs/rsl_rl/g1_velocity/2026-12-30_12-22-26/model_4200.pt \
+  --viewer viser
+
+env:
+RTX 3060 Laptop 6GB, Win11 WSL2 Ubuntu 22.04, driver 546.30 / CUDA 12.3
+conda env unitree_rl_mjlab, Python 3.11
