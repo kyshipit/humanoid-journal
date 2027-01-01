@@ -1,0 +1,6 @@
+count = 1
+name: Xbox 360 Controller | axes: 6 | buttons: 8 | hats: 1
+LT(a2)=-1.00 RT(a5)=-1.00 A(b0)=0 hat=(0, 0) LY(a1)=+0.00
+LT(a2)=+1.00 RT(a5)=-1.00 A(b0)=0 hat=(0, 1) LY(a1)=+0.00
+LT(a2)=-1.00 RT(a5)=+1.00 A(b0)=1 hat=(0, 0) LY(a1)=+0.00
+LT(a2)=-1.00 RT(a5)=-1.00 A(b0)=0 hat=(0, 0) LY(a1)=-0.73
